@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-11-29",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-11-29",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-11-28",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4546,6 +4557,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "How Much Wealth Is Enough? | Sadhguru",
+      "description": "Make the whole world yours, or make nothing yours. Both ways work. But \"this is mine, that is not mine\" will make you a prejudiced ...",
+      "url": "https://www.youtube.com/watch?v=XVPTaa00Wfw",
+      "thumbnail": "https://i.ytimg.com/vi/XVPTaa00Wfw/hqdefault.jpg",
+      "date": "2026-11-28",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "AI Is Not A Threat | Sadhguru",
+      "description": "In the latest episode of Sadhguru 360, Sadhguru explains why artificial intelligence need not be seen as a threat to human ...",
+      "url": "https://www.youtube.com/watch?v=0QCbeXELGoo",
+      "thumbnail": "https://i.ytimg.com/vi/0QCbeXELGoo/hqdefault.jpg",
+      "date": "2026-11-29",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "People need entertainment because they are not simply ecstatic by themselves. –Sg",
       "description": "",
@@ -15558,5 +15595,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-11-28T08:34:08.677265"
+  "last_updated": "2026-11-29T08:07:21.248071"
 }
