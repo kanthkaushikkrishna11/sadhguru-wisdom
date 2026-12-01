@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-01",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-01",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-11-30",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4568,6 +4579,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "What Is the Purpose of Life? | Sadhguru",
+      "description": "People who are bursting with life do not need a purpose to live. Life is a purpose unto itself. –Sg.",
+      "url": "https://www.youtube.com/watch?v=mVRoI0yWS8I",
+      "thumbnail": "https://i.ytimg.com/vi/mVRoI0yWS8I/hqdefault.jpg",
+      "date": "2026-12-01",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Ranveer Singh Asks Sadhguru: Is Being Ambitious Bad?",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=Juy_VGfOUOI",
+      "thumbnail": "https://i.ytimg.com/vi/Juy_VGfOUOI/hqdefault.jpg",
+      "date": "2026-12-01",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "How Much Wealth Is Enough? | Sadhguru",
       "description": "Make the whole world yours, or make nothing yours. Both ways work. But \"this is mine, that is not mine\" will make you a prejudiced ...",
@@ -15606,5 +15643,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-11-30T09:14:36.267707"
+  "last_updated": "2026-12-01T16:50:06.767513"
 }
