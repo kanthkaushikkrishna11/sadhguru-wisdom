@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-02",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-02",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-01",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4579,6 +4590,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Bengaluru Welcomes Sadhguru #Youth&amp;Truth | Sadhguru",
+      "description": "Bengaluru welcomes Sadhguru! A wave of excitement swept through Jain University as Sadhguru arrived for the much-awaited ...",
+      "url": "https://www.youtube.com/watch?v=mdCHsNBIsyM",
+      "thumbnail": "https://i.ytimg.com/vi/mdCHsNBIsyM/hqdefault.jpg",
+      "date": "2026-12-02",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Unfiltered Questions, Unmissable Answers. Youth and Truth Is Back!",
+      "description": "Youth and Truth is back, and the excitement is real! Curious minds, lively exchanges, lots of laughter and an energy that's hard to ...",
+      "url": "https://www.youtube.com/watch?v=YtxECAi7D7U",
+      "thumbnail": "https://i.ytimg.com/vi/YtxECAi7D7U/hqdefault.jpg",
+      "date": "2026-12-02",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "How To Handle Toxic Relationships | Sadhguru",
+      "description": "Watch Sadhguru's insightful answers and imbibe his profound wisdom as he brings Youth and Truth back. Drop your questions in ...",
+      "url": "https://www.youtube.com/watch?v=I2i_bBF7eBE",
+      "thumbnail": "https://i.ytimg.com/vi/I2i_bBF7eBE/hqdefault.jpg",
+      "date": "2026-12-02",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Let’s Boom! | Sadhguru",
+      "description": "Make your mind a miracle, not a misery manufacturer. Let us make it happen. -Sg.",
+      "url": "https://www.youtube.com/watch?v=VSBVhZpyA2U",
+      "thumbnail": "https://i.ytimg.com/vi/VSBVhZpyA2U/hqdefault.jpg",
+      "date": "2026-12-02",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "What Is the Purpose of Life? | Sadhguru",
       "description": "People who are bursting with life do not need a purpose to live. Life is a purpose unto itself. –Sg.",
@@ -15643,5 +15706,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-01T16:50:06.767513"
+  "last_updated": "2026-12-02T22:13:31.333334"
 }
