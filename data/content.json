@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-04",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-04",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-02",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4590,6 +4601,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "For the Love of Flying #Youth&amp;Truth | Sadhguru",
+      "description": "For the love of flying! Next Gen aerospace engineers walk Sadhguru through their aerospace projects at JAIN University.",
+      "url": "https://www.youtube.com/watch?v=bRzxl_tj7Rs",
+      "thumbnail": "https://i.ytimg.com/vi/bRzxl_tj7Rs/hqdefault.jpg",
+      "date": "2026-12-03",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Should You Follow Traditions Or Challenge Them? | Sadhguru",
+      "description": "At a Youth and Truth event at JAIN (Deemed-to-be University), Sadhguru responds to a student's question about questioning ...",
+      "url": "https://www.youtube.com/watch?v=0uqdCReU5Us",
+      "thumbnail": "https://i.ytimg.com/vi/0uqdCReU5Us/hqdefault.jpg",
+      "date": "2026-12-03",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Bengaluru Welcomes Sadhguru #Youth&amp;Truth | Sadhguru",
       "description": "Bengaluru welcomes Sadhguru! A wave of excitement swept through Jain University as Sadhguru arrived for the much-awaited ...",
@@ -15706,5 +15743,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-02T22:13:31.333334"
+  "last_updated": "2026-12-04T01:35:56.566677"
 }
