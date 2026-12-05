@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-05",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-05",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-04",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4601,6 +4612,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Romance, Procrastination &amp; Toxic Families | Srinidhi Shetty &amp; Sadhguru @Jain University #Youth&amp;Truth",
+      "description": "What does it mean to be truly young? Is selflessness even possible? How to deal with toxic relationships? And what should you ...",
+      "url": "https://www.youtube.com/watch?v=xqhhT2-EFN0",
+      "thumbnail": "https://i.ytimg.com/vi/xqhhT2-EFN0/hqdefault.jpg",
+      "date": "2026-12-04",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "How To Develop An Aura Like Sadhguru",
+      "description": "Don't believe anything that you cannot see. But don't disbelieve it either. You must be willing to look. Realizing that “I do not know” ...",
+      "url": "https://www.youtube.com/watch?v=RCifWK5UHHQ",
+      "thumbnail": "https://i.ytimg.com/vi/RCifWK5UHHQ/hqdefault.jpg",
+      "date": "2026-12-04",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Dhoni, IPL &amp; Creating A Culture Of Sport | Sadhguru",
+      "description": "Sport can play an important role in the making of the nation. It is time we create a culture of sport. –Sg.",
+      "url": "https://www.youtube.com/watch?v=UISMAWVrvQQ",
+      "thumbnail": "https://i.ytimg.com/vi/UISMAWVrvQQ/hqdefault.jpg",
+      "date": "2026-12-05",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "For the Love of Flying #Youth&amp;Truth | Sadhguru",
       "description": "For the love of flying! Next Gen aerospace engineers walk Sadhguru through their aerospace projects at JAIN University.",
@@ -15743,5 +15793,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-04T01:35:56.566677"
+  "last_updated": "2026-12-05T08:37:37.450629"
 }
