@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-06",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-06",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-05",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4612,6 +4623,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "How Important Are Friends? | Sadhguru",
+      "description": "When you are growing up, you need the bond of friendships, but as you grow, you must see how to be involved with everything in ...",
+      "url": "https://www.youtube.com/watch?v=-ZhLj2H-q-M",
+      "thumbnail": "https://i.ytimg.com/vi/-ZhLj2H-q-M/hqdefault.jpg",
+      "date": "2026-12-05",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Luck Or Hard Work? | Sadhguru",
+      "description": "If you are trying to win by luck, best of luck. Even if there is such a thing as luck, it is not your business – let it work by itself.",
+      "url": "https://www.youtube.com/watch?v=bAaRnvO2mx0",
+      "thumbnail": "https://i.ytimg.com/vi/bAaRnvO2mx0/hqdefault.jpg",
+      "date": "2026-12-06",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Romance, Procrastination &amp; Toxic Families | Srinidhi Shetty &amp; Sadhguru @Jain University #Youth&amp;Truth",
       "description": "What does it mean to be truly young? Is selflessness even possible? How to deal with toxic relationships? And what should you ...",
@@ -15793,5 +15830,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-05T08:37:37.450629"
+  "last_updated": "2026-12-06T08:22:13.135921"
 }
