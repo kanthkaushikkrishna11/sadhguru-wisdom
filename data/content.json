@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-07",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-07",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-06",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4623,6 +4634,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "We Have To Ensure Soil Stays Rich &amp; Alive For Generations To Come | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=wL6SA8CfIyo",
+      "thumbnail": "https://i.ytimg.com/vi/wL6SA8CfIyo/hqdefault.jpg",
+      "date": "2026-12-06",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Beyond the Court: Sadhguru &amp; Rohan Bopanna With Young Athletes",
+      "description": "A day of memorable moments with Sadhguru and Rohan Bopanna at the Centre for Sports Excellence, Bengaluru! From exploring ...",
+      "url": "https://www.youtube.com/watch?v=t8XElgLW7Yk",
+      "thumbnail": "https://i.ytimg.com/vi/t8XElgLW7Yk/hqdefault.jpg",
+      "date": "2026-12-06",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "A Fun Day Out at Kadalekai Parishe with Sadhguru &amp; Radhe",
+      "description": "Groundnuts, conversations and a taste of Bengaluru's festive spirit! Sadhguru and Radhe explore Bengaluru's Kadalekai ...",
+      "url": "https://www.youtube.com/watch?v=FcAhthCqv0s",
+      "thumbnail": "https://i.ytimg.com/vi/FcAhthCqv0s/hqdefault.jpg",
+      "date": "2026-12-07",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Transformation Is Never Comfortable, But It&#39;s Liberating | Sadhguru",
+      "description": "Transformation means the old should not remain, something totally new has to take shape.",
+      "url": "https://www.youtube.com/watch?v=y1dqdWa4KLA",
+      "thumbnail": "https://i.ytimg.com/vi/y1dqdWa4KLA/hqdefault.jpg",
+      "date": "2026-12-07",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "How Important Are Friends? | Sadhguru",
       "description": "When you are growing up, you need the bond of friendships, but as you grow, you must see how to be involved with everything in ...",
@@ -15830,5 +15893,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-06T08:22:13.135921"
+  "last_updated": "2026-12-07T09:13:08.898470"
 }
