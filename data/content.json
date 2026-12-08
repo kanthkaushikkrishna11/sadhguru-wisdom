@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-08",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-08",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-07",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4634,6 +4645,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "What Bharat Needs To Build A Sporting Culture — Rohan Bopanna &amp; Sadhguru",
+      "description": "In a candid conversation with Grand Slam Champion Rohan Bopanna and young athletes at the Center of Sports Excellence, ...",
+      "url": "https://www.youtube.com/watch?v=YhG2UAKL4yM",
+      "thumbnail": "https://i.ytimg.com/vi/YhG2UAKL4yM/hqdefault.jpg",
+      "date": "2026-12-07",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "The Real Solution to Floods &amp; Droughts | Sadhguru &amp; Shri Devendra Fadnavis",
+      "description": "On 21 November, Sadhguru and the Hon'ble Maharashtra Chief Minister Shri Devendra Fadnavis explored the real reason ...",
+      "url": "https://www.youtube.com/watch?v=2yCoL4nr15Y",
+      "thumbnail": "https://i.ytimg.com/vi/2yCoL4nr15Y/hqdefault.jpg",
+      "date": "2026-12-07",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Poochun Kya? Youth and Truth Rap Song | Sadhguru",
+      "description": "Career confusion, relationship drama, that 2 AM thought on replay… Gen Z dropped every question in a verse, and now ...",
+      "url": "https://www.youtube.com/watch?v=HyXbs6kuoRc",
+      "thumbnail": "https://i.ytimg.com/vi/HyXbs6kuoRc/hqdefault.jpg",
+      "date": "2026-12-08",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "We Have To Ensure Soil Stays Rich &amp; Alive For Generations To Come | Sadhguru",
       "description": "",
@@ -15893,5 +15943,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-07T09:13:08.898470"
+  "last_updated": "2026-12-08T11:28:53.138396"
 }
