@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-09",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-09",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-08",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4645,6 +4656,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "What Truly Works In Life? | Sadhguru",
+      "description": "Sadhguru explains how to recognize what truly works in life and how committing to it can lead to a wonderful life. “Soak in Ecstasy ...",
+      "url": "https://www.youtube.com/watch?v=5Wpz7AggP5c",
+      "thumbnail": "https://i.ytimg.com/vi/5Wpz7AggP5c/hqdefault.jpg",
+      "date": "2026-12-08",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Why Do What You Hate? | Sadhguru",
+      "description": "You are here for just a brief amount of time. Why would you spend it doing something you hate? You must do what you love and ...",
+      "url": "https://www.youtube.com/watch?v=PiqY07xg4HU",
+      "thumbnail": "https://i.ytimg.com/vi/PiqY07xg4HU/hqdefault.jpg",
+      "date": "2026-12-09",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "What Bharat Needs To Build A Sporting Culture — Rohan Bopanna &amp; Sadhguru",
       "description": "In a candid conversation with Grand Slam Champion Rohan Bopanna and young athletes at the Center of Sports Excellence, ...",
@@ -15943,5 +15980,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-08T11:28:53.138396"
+  "last_updated": "2026-12-09T12:09:23.802282"
 }
