@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-10",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-10",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-09",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4656,6 +4667,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Groundnuts: Soaked, Boiled or Roasted? | Sadhguru",
+      "description": "Radhe and Sadhguru discuss the best way to consume groundnuts.",
+      "url": "https://www.youtube.com/watch?v=Pflb9x2Pb7c",
+      "thumbnail": "https://i.ytimg.com/vi/Pflb9x2Pb7c/hqdefault.jpg",
+      "date": "2026-12-10",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Sadhguru On The Delimitation &amp; Women’s Reservation Bills",
+      "description": "50% of the nation's population having no say in policymaking is not a good way to run the country. Women must have a say in ...",
+      "url": "https://www.youtube.com/watch?v=aFlaySqE5PE",
+      "thumbnail": "https://i.ytimg.com/vi/aFlaySqE5PE/hqdefault.jpg",
+      "date": "2026-12-10",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "How to Let Go When Friends Leave | Sadhguru",
+      "description": "Once you are born as a human being, everything – every thought and emotion that you generate, how you sit, stand, breathe, and ...",
+      "url": "https://www.youtube.com/watch?v=Aw4TG-_Z1d8",
+      "thumbnail": "https://i.ytimg.com/vi/Aw4TG-_Z1d8/hqdefault.jpg",
+      "date": "2026-12-10",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "What Truly Works In Life? | Sadhguru",
       "description": "Sadhguru explains how to recognize what truly works in life and how committing to it can lead to a wonderful life. “Soak in Ecstasy ...",
@@ -15980,5 +16030,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-09T12:09:23.802282"
+  "last_updated": "2026-12-10T14:55:58.803389"
 }
