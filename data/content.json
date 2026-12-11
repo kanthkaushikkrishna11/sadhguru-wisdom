@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-11",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-11",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-10",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4667,6 +4678,19 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "When Someone Was Nasty To You | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=Y_LnLMN4_KU",
+      "thumbnail": "https://i.ytimg.com/vi/Y_LnLMN4_KU/hqdefault.jpg",
+      "date": "2026-12-11",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Groundnuts: Soaked, Boiled or Roasted? | Sadhguru",
       "description": "Radhe and Sadhguru discuss the best way to consume groundnuts.",
@@ -16030,5 +16054,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-10T14:55:58.803389"
+  "last_updated": "2026-12-11T15:56:42.743563"
 }
