@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-12",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-12",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-11",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4678,6 +4689,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "What Is Karma? | Sadhguru",
+      "description": "When you say, 'My Life is my Karma,' you are saying, 'My Life is my Making.' This is the most dynamic way to exist. –Sg.",
+      "url": "https://www.youtube.com/watch?v=j-6kCQWSjxk",
+      "thumbnail": "https://i.ytimg.com/vi/j-6kCQWSjxk/hqdefault.jpg",
+      "date": "2026-12-11",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "A Powerful System to Access Grace | Sadhguru",
+      "description": "Sadhguru speaks about Mahima – a powerful system through which one can make grace a living presence and guide in one's life.",
+      "url": "https://www.youtube.com/watch?v=LzSjr2fS9MA",
+      "thumbnail": "https://i.ytimg.com/vi/LzSjr2fS9MA/hqdefault.jpg",
+      "date": "2026-12-12",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Dangers of an Overactive Swadhishthana | Sadhguru",
+      "description": "Sadhguru delves into the Swadhishthana chakra, revealing its connection to pleasure-seeking, violence and sexuality, and why ...",
+      "url": "https://www.youtube.com/watch?v=A_KNXR-xwKA",
+      "thumbnail": "https://i.ytimg.com/vi/A_KNXR-xwKA/hqdefault.jpg",
+      "date": "2026-12-12",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Will Isha Make Sadhguru A God ?",
+      "description": "A spiritual process is not a belief, it is a tool. When someone offers you a tool that transforms your life, bowing down to its source is ...",
+      "url": "https://www.youtube.com/watch?v=LQca3-caq60",
+      "thumbnail": "https://i.ytimg.com/vi/LQca3-caq60/hqdefault.jpg",
+      "date": "2026-12-12",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "When Someone Was Nasty To You | Sadhguru",
       "description": "",
@@ -16054,5 +16117,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-11T15:56:42.743563"
+  "last_updated": "2026-12-12T15:11:58.799488"
 }
