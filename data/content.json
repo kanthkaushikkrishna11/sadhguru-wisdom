@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-13",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-13",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-12",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4689,6 +4700,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Is It OK To Drink, Smoke &amp; Party?",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=aEhZ7kh52TU",
+      "thumbnail": "https://i.ytimg.com/vi/aEhZ7kh52TU/hqdefault.jpg",
+      "date": "2026-12-13",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "A Daily Step Toward Longevity | Sadhguru",
+      "description": "Sadhguru explains why rising lifestyle diseases make Classical Hatha Yoga more relevant than ever, and the importance of ...",
+      "url": "https://www.youtube.com/watch?v=oRT7uvhXPg8",
+      "thumbnail": "https://i.ytimg.com/vi/oRT7uvhXPg8/hqdefault.jpg",
+      "date": "2026-12-13",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "What Is Karma? | Sadhguru",
       "description": "When you say, 'My Life is my Karma,' you are saying, 'My Life is my Making.' This is the most dynamic way to exist. –Sg.",
@@ -16117,5 +16154,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-12T15:11:58.799488"
+  "last_updated": "2026-12-13T13:59:11.649942"
 }
