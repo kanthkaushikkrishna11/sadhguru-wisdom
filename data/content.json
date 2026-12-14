@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-14",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-14",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-13",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4700,6 +4711,19 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Why Women’s Clothing Is Judged | Sadhguru",
+      "description": "Neither the religious nor the lecherous should determine how women should dress. Let women decide how they want to be attired ...",
+      "url": "https://www.youtube.com/watch?v=1ByjXxY4gGQ",
+      "thumbnail": "https://i.ytimg.com/vi/1ByjXxY4gGQ/hqdefault.jpg",
+      "date": "2026-12-14",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Is It OK To Drink, Smoke &amp; Party?",
       "description": "",
@@ -16154,5 +16178,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-13T13:59:11.649942"
+  "last_updated": "2026-12-14T15:01:14.196176"
 }
