@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-15",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-15",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-14",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4711,6 +4722,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Eliminate Friction from Your Life | Sadhguru",
+      "description": "Sadhguru explains that consciousness is not something to be forced or taught, but a natural consequence when one is ...",
+      "url": "https://www.youtube.com/watch?v=MLKQGnDT5q0",
+      "thumbnail": "https://i.ytimg.com/vi/MLKQGnDT5q0/hqdefault.jpg",
+      "date": "2026-12-15",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Dreams, Betrayal &amp; Purpose of Life | Sadhguru with Young Content Creators",
+      "description": "Feeling old at 29? Torn between your dreams and your parents' expectations? Trying to move beyond a painful relationship, ...",
+      "url": "https://www.youtube.com/watch?v=DG_7azll3Xo",
+      "thumbnail": "https://i.ytimg.com/vi/DG_7azll3Xo/hqdefault.jpg",
+      "date": "2026-12-15",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Fun, Candid &amp; Memorable Moments | Youth and Truth at JAIN University",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=OCreVq49N2o",
+      "thumbnail": "https://i.ytimg.com/vi/OCreVq49N2o/hqdefault.jpg",
+      "date": "2026-12-15",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Why Women’s Clothing Is Judged | Sadhguru",
       "description": "Neither the religious nor the lecherous should determine how women should dress. Let women decide how they want to be attired ...",
@@ -16178,5 +16228,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-14T15:01:14.196176"
+  "last_updated": "2026-12-15T19:55:03.981813"
 }
