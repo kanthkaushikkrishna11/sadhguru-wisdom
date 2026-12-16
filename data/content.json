@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-16",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-16",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-15",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4722,6 +4733,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Is Moving Abroad a Betrayal of Bharat? | Sadhguru",
+      "description": "Going abroad is not a betrayal of Bharat. But the Nation invests in educating you. Some sense of payback should be there, ...",
+      "url": "https://www.youtube.com/watch?v=StsQTqZHQnU",
+      "thumbnail": "https://i.ytimg.com/vi/StsQTqZHQnU/hqdefault.jpg",
+      "date": "2026-12-16",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "A Candid Peek Into #YouthAndTruth At RV Educational Institutions, Bengaluru | Sadhguru",
+      "description": "Careers, relationships, purpose — students brought their curiosity and real-life questions to Sadhguru at #YouthAndTruth, RV ...",
+      "url": "https://www.youtube.com/watch?v=efIsYM8tURU",
+      "thumbnail": "https://i.ytimg.com/vi/efIsYM8tURU/hqdefault.jpg",
+      "date": "2026-12-16",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Eliminate Friction from Your Life | Sadhguru",
       "description": "Sadhguru explains that consciousness is not something to be forced or taught, but a natural consequence when one is ...",
@@ -16228,5 +16265,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-15T19:55:03.981813"
+  "last_updated": "2026-12-16T11:58:50.625774"
 }
