@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-18",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-18",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-17",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4744,6 +4755,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Cold Shower When You Have A Cold? | Sadhguru",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=MOPifPbRYZ0",
+      "thumbnail": "https://i.ytimg.com/vi/MOPifPbRYZ0/hqdefault.jpg",
+      "date": "2026-12-17",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Is Poha Healthy? | Sadhguru",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=Xlk7D-QyR48",
+      "thumbnail": "https://i.ytimg.com/vi/Xlk7D-QyR48/hqdefault.jpg",
+      "date": "2026-12-17",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Mastering the Circus of Your Mind | Sadhguru",
+      "description": "Begin 2027 with Sadhguru's Wisdom Bomb. For more such insights, download and meditate with the Miracle of Mind app.",
+      "url": "https://www.youtube.com/watch?v=z63MP0cGOIA",
+      "thumbnail": "https://i.ytimg.com/vi/z63MP0cGOIA/hqdefault.jpg",
+      "date": "2026-12-18",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Your Life Is Your Making | Sadhguru",
+      "description": "Begin 2027 with Sadhguru's Wisdom Bomb. For more such insights, download and meditate with the Miracle of Mind app.",
+      "url": "https://www.youtube.com/watch?v=9XrTWUGXdcI",
+      "thumbnail": "https://i.ytimg.com/vi/9XrTWUGXdcI/hqdefault.jpg",
+      "date": "2026-12-18",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Is Moving Abroad a Betrayal of Bharat? | Sadhguru",
       "description": "Going abroad is not a betrayal of Bharat. But the Nation invests in educating you. Some sense of payback should be there, ...",
@@ -16276,5 +16339,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-17T06:46:18.764436"
+  "last_updated": "2026-12-18T06:00:55.721572"
 }
