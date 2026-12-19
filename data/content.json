@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-19",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-19",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-18",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4755,6 +4766,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Witness the grand finale of Isha Gramotsavam | 27 December| Isha Yoga Center | Coimbatore | Sadhguru",
+      "description": "A celebration for the whole family. A celebration of rural Bharat. The Isha Gramotsavam Grand Finale is happening on 27 ...",
+      "url": "https://www.youtube.com/watch?v=W7MbEvgXH9s",
+      "thumbnail": "https://i.ytimg.com/vi/W7MbEvgXH9s/hqdefault.jpg",
+      "date": "2026-12-18",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Witness the grand finale of Isha Gramotsavam | 27 December| Isha Yoga Center | Coimbatore | Sadhguru",
+      "description": "A celebration for the whole family. A celebration of rural Bharat. The Isha Gramotsavam Grand Finale is happening on 27 ...",
+      "url": "https://www.youtube.com/watch?v=kPO-Kot9oVI",
+      "thumbnail": "https://i.ytimg.com/vi/kPO-Kot9oVI/hqdefault.jpg",
+      "date": "2026-12-18",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "The Power of Ancient Hindu Marriage Rituals | Sadhguru",
+      "description": "Sadhguru: In India, there was a whole science behind conducting a marriage. When two people were to be married, it was not just ...",
+      "url": "https://www.youtube.com/watch?v=UaEIbH1TZkc",
+      "thumbnail": "https://i.ytimg.com/vi/UaEIbH1TZkc/hqdefault.jpg",
+      "date": "2026-12-18",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "The Devil’s 3 Powerful Tools | Sadhguru",
+      "description": "Sadhguru throws light on the three things one must avoid to become a successful entrepreneur. Sadhguru 360 A unique, ...",
+      "url": "https://www.youtube.com/watch?v=4Pk-Z6zE-54",
+      "thumbnail": "https://i.ytimg.com/vi/4Pk-Z6zE-54/hqdefault.jpg",
+      "date": "2026-12-19",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Cold Shower When You Have A Cold? | Sadhguru",
       "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
@@ -16339,5 +16402,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-18T06:00:55.721572"
+  "last_updated": "2026-12-19T05:49:57.512228"
 }
