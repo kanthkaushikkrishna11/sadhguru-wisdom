@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-20",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-20",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-19",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4766,6 +4777,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Essence of Sadhguru’s Life &amp; Work | Sadhguru",
+      "description": "Sadhguru explains that his work is not rooted in belief systems, philosophies, or ideologies, but in sharing an inner experience of ...",
+      "url": "https://www.youtube.com/watch?v=2sDQLqmpw9I",
+      "thumbnail": "https://i.ytimg.com/vi/2sDQLqmpw9I/hqdefault.jpg",
+      "date": "2026-12-19",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Is Compulsion Killing Your Love, Ambition &amp; Career? | Sadhguru at RV College #Youth&amp;Truth",
+      "description": "At NMKRV College, Bengaluru, Sadhguru sat down with students who brought everything to the table – gaming addiction, ...",
+      "url": "https://www.youtube.com/watch?v=9UYcS0Cdiak",
+      "thumbnail": "https://i.ytimg.com/vi/9UYcS0Cdiak/hqdefault.jpg",
+      "date": "2026-12-19",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Access the Cosmos With This Tool | Sadhguru",
+      "description": "Yantra Ceremony with Sadhguru” offers a rare opportunity to receive the powerful Bhairavi Yantra Sadhana and a personalized ...",
+      "url": "https://www.youtube.com/watch?v=P8RNpJa_sAo",
+      "thumbnail": "https://i.ytimg.com/vi/P8RNpJa_sAo/hqdefault.jpg",
+      "date": "2026-12-20",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Witness the grand finale of Isha Gramotsavam | 27 December| Isha Yoga Center | Coimbatore | Sadhguru",
       "description": "A celebration for the whole family. A celebration of rural Bharat. The Isha Gramotsavam Grand Finale is happening on 27 ...",
@@ -16402,5 +16452,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-19T05:49:57.512228"
+  "last_updated": "2026-12-20T05:47:12.841608"
 }
