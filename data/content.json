@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-22",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-22",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-21",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4788,6 +4799,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Effortless Meditation | Sadhguru",
+      "description": "You will become absolutely meditative without effort, if you simply sit and keep everything you think you are aside – your genetics, ...",
+      "url": "https://www.youtube.com/watch?v=PBaji9YQR2w",
+      "thumbnail": "https://i.ytimg.com/vi/PBaji9YQR2w/hqdefault.jpg",
+      "date": "2026-12-21",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Be in Tune with Life | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=6D-skq-BL4o",
+      "thumbnail": "https://i.ytimg.com/vi/6D-skq-BL4o/hqdefault.jpg",
+      "date": "2026-12-22",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Where Should You Keep Your Phone? | Sadhguru",
       "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
@@ -16502,5 +16539,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-21T06:38:30.193398"
+  "last_updated": "2026-12-22T07:10:04.346951"
 }
