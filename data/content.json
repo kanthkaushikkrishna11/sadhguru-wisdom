@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-23",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-23",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-22",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4799,6 +4810,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "How Ramanujan’s Devi Revealed Insights Into Black Holes | #NationalMathematicsDay",
+      "description": "This #NationalMathematicsDay, discover the inspiring story of Srinivasa Ramanujan, Bharat's extraordinary mathematical genius.",
+      "url": "https://www.youtube.com/watch?v=MZtYufPsTh4",
+      "thumbnail": "https://i.ytimg.com/vi/MZtYufPsTh4/hqdefault.jpg",
+      "date": "2026-12-22",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Hampi: A Story of Human Effort and Ingenuity | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=ckcUuSFrr-A",
+      "thumbnail": "https://i.ytimg.com/vi/ckcUuSFrr-A/hqdefault.jpg",
+      "date": "2026-12-23",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Effortless Meditation | Sadhguru",
       "description": "You will become absolutely meditative without effort, if you simply sit and keep everything you think you are aside – your genetics, ...",
@@ -16539,5 +16576,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-22T07:10:04.346951"
+  "last_updated": "2026-12-23T06:45:13.845427"
 }
