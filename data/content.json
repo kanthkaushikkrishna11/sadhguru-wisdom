@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-24",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-24",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-23",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4810,6 +4821,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Is Sexuality Ruling Your Life? | Sadhguru",
+      "description": "Money and sexuality are a part of life, but if they become the whole of your life, it is sickness. –Sg.",
+      "url": "https://www.youtube.com/watch?v=Wx3PXmfYcwc",
+      "thumbnail": "https://i.ytimg.com/vi/Wx3PXmfYcwc/hqdefault.jpg",
+      "date": "2026-12-23",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Sadhguru 360 - Ep #9: From Darkness To Light | 4K UHD",
+      "description": "On the occasion of Margashirsha Purnima, Sadhguru explores the spiritual significance of Margazhi and the winter solstice, ...",
+      "url": "https://www.youtube.com/watch?v=jdc5FI4ezpk",
+      "thumbnail": "https://i.ytimg.com/vi/jdc5FI4ezpk/hqdefault.jpg",
+      "date": "2026-12-23",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "How Ramanujan’s Devi Revealed Insights Into Black Holes | #NationalMathematicsDay",
       "description": "This #NationalMathematicsDay, discover the inspiring story of Srinivasa Ramanujan, Bharat's extraordinary mathematical genius.",
@@ -16576,5 +16613,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-23T06:45:13.845427"
+  "last_updated": "2026-12-24T06:54:29.450411"
 }
