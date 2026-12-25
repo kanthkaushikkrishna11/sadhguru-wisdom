@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-25",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-25",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-24",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4821,6 +4832,58 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Uttarayana is coming — time to rise and shine | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=a3iHSKF8k8s",
+      "thumbnail": "https://i.ytimg.com/vi/a3iHSKF8k8s/hqdefault.jpg",
+      "date": "2026-12-24",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Where Will Jesus Return? | Sadhguru",
+      "description": "The most important thing if you want to grow is that you don't define your life. It is important to plan a few things but they must not ...",
+      "url": "https://www.youtube.com/watch?v=Mggsup8P5sk",
+      "thumbnail": "https://i.ytimg.com/vi/Mggsup8P5sk/hqdefault.jpg",
+      "date": "2026-12-24",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "From Darkness To Light | Sadhguru",
+      "description": "On the occasion of Margashirsha Purnima, Sadhguru explores the spiritual significance of Margazhi and the winter solstice, ...",
+      "url": "https://www.youtube.com/watch?v=qmJmuoQvHrk",
+      "thumbnail": "https://i.ytimg.com/vi/qmJmuoQvHrk/hqdefault.jpg",
+      "date": "2026-12-24",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Why We Worship Jesus | Sadhguru",
+      "description": "Jesus' life is a reminder that no matter what the world throws at you, you always have the freedom to choose how to respond.",
+      "url": "https://www.youtube.com/watch?v=iO6loZCCdOY",
+      "thumbnail": "https://i.ytimg.com/vi/iO6loZCCdOY/hqdefault.jpg",
+      "date": "2026-12-25",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Is Sexuality Ruling Your Life? | Sadhguru",
       "description": "Money and sexuality are a part of life, but if they become the whole of your life, it is sickness. –Sg.",
@@ -16613,5 +16676,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-24T06:54:29.450411"
+  "last_updated": "2026-12-25T07:13:07.097956"
 }
