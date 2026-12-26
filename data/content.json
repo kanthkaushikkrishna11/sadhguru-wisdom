@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-26",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-26",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-25",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4832,6 +4843,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Why Brahmacharya Is Observed During Margazhi | Sadhguru",
+      "description": "Margazhi is a month of intensified sadhana. Rather than slipping into physical lethargy or mental dullness, one can consciously ...",
+      "url": "https://www.youtube.com/watch?v=OO3S8Jd0ACQ",
+      "thumbnail": "https://i.ytimg.com/vi/OO3S8Jd0ACQ/hqdefault.jpg",
+      "date": "2026-12-25",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "May Your Dreams Not Be Fulfilled | Sadhguru",
+      "description": "My blessing to you is, 'May your dreams not be fulfilled. Let something that you could not even dream of happen to you.' -Sg.",
+      "url": "https://www.youtube.com/watch?v=cob4r67sZ30",
+      "thumbnail": "https://i.ytimg.com/vi/cob4r67sZ30/hqdefault.jpg",
+      "date": "2026-12-26",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Uttarayana is coming — time to rise and shine | Sadhguru",
       "description": "",
@@ -16676,5 +16713,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-25T07:13:07.097956"
+  "last_updated": "2026-12-26T06:52:27.124578"
 }
