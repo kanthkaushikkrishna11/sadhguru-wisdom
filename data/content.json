@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-27",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-27",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-26",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4843,6 +4854,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "An Important Step to Keep Children Away from Addiction | Sadhguru",
+      "description": "One significant thing you can do for your children is ensure they spend time in nature. What parents and schools cannot teach, ...",
+      "url": "https://www.youtube.com/watch?v=KGHq6mH5lD0",
+      "thumbnail": "https://i.ytimg.com/vi/KGHq6mH5lD0/hqdefault.jpg",
+      "date": "2026-12-26",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Sadhguru and Radhe Buy Groundnuts &amp; Chill at Kadalekai Parishe",
+      "description": "On World Soil Day, at Basavanagudi's Kadalekai Parishe, Sadhguru shared childhood memories of eating groundnuts straight ...",
+      "url": "https://www.youtube.com/watch?v=KC4d2pc6xS4",
+      "thumbnail": "https://i.ytimg.com/vi/KC4d2pc6xS4/hqdefault.jpg",
+      "date": "2026-12-26",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Come Alive! | Sadhguru",
+      "description": "Ho Ho Ho! Before another year goes by, Come Alive!",
+      "url": "https://www.youtube.com/watch?v=D3X2zvFL76c",
+      "thumbnail": "https://i.ytimg.com/vi/D3X2zvFL76c/hqdefault.jpg",
+      "date": "2026-12-27",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Why Brahmacharya Is Observed During Margazhi | Sadhguru",
       "description": "Margazhi is a month of intensified sadhana. Rather than slipping into physical lethargy or mental dullness, one can consciously ...",
@@ -16713,5 +16763,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-26T06:52:27.124578"
+  "last_updated": "2026-12-27T06:44:10.285138"
 }
