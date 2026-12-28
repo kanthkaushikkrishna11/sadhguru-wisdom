@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-28",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-28",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-27",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4854,6 +4865,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "If you want the life that you are to be enhanced, in is the only way out.",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=29vcXJO6OH8",
+      "thumbnail": "https://i.ytimg.com/vi/29vcXJO6OH8/hqdefault.jpg",
+      "date": "2026-12-27",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Reading Books Is Not Spirituality | Sadhguru",
+      "description": "Sadhguru explains that spirituality cannot be found in thoughts or literature, emphasizing that a single inward step is worth more ...",
+      "url": "https://www.youtube.com/watch?v=psIj7fKIhWQ",
+      "thumbnail": "https://i.ytimg.com/vi/psIj7fKIhWQ/hqdefault.jpg",
+      "date": "2026-12-28",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "An Important Step to Keep Children Away from Addiction | Sadhguru",
       "description": "One significant thing you can do for your children is ensure they spend time in nature. What parents and schools cannot teach, ...",
@@ -16763,5 +16800,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-27T06:44:10.285138"
+  "last_updated": "2026-12-28T07:35:34.915306"
 }
