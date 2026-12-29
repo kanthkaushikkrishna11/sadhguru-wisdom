@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-29",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-29",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-28",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4865,6 +4876,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "The Sporting Spirit of Bharat Comes Alive at Adiyogi! | Sadhguru",
+      "description": "The sporting spirit of Bharat comes alive at Adiyogi! Catch a glimpse of the grand finale of Isha Gramotsavam 2026. Sadhguru 360 ...",
+      "url": "https://www.youtube.com/watch?v=ilQglg7rq6s",
+      "thumbnail": "https://i.ytimg.com/vi/ilQglg7rq6s/hqdefault.jpg",
+      "date": "2026-12-28",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Don&#39;t Cause Doomsday For The World | Sadhguru",
+      "description": "If we do not act to reverse the threat of soil extinction, we are manufacturing a doomsday. Every responsible scientist in the world ...",
+      "url": "https://www.youtube.com/watch?v=v-iQUZTo-dg",
+      "thumbnail": "https://i.ytimg.com/vi/v-iQUZTo-dg/hqdefault.jpg",
+      "date": "2026-12-28",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Usher In The New Year With Adiyogi | Sadhguru",
+      "description": "",
+      "url": "https://www.youtube.com/watch?v=6TxIuWJgISI",
+      "thumbnail": "https://i.ytimg.com/vi/6TxIuWJgISI/hqdefault.jpg",
+      "date": "2026-12-29",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "If you want the life that you are to be enhanced, in is the only way out.",
       "description": "",
@@ -16800,5 +16850,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-28T07:35:34.915306"
+  "last_updated": "2026-12-29T07:48:36.441792"
 }
