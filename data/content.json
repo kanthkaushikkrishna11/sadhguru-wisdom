@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2026-12-31",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2026-12-31",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-30",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4887,6 +4898,32 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "The Sporting Spirit of Bharat Comes Alive at Adiyogi! | Sadhguru",
+      "description": "The sporting spirit of Bharat comes alive at Adiyogi! Catch a glimpse of the grand finale of Isha Gramotsavam 2026.",
+      "url": "https://www.youtube.com/watch?v=dPiePJsjI3c",
+      "thumbnail": "https://i.ytimg.com/vi/dPiePJsjI3c/hqdefault.jpg",
+      "date": "2026-12-30",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Alia Bhatt asks Sadhguru how many hours he sleeps. Hear Sadhguru’s response. #throwback",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=-tOpa4F4MjQ",
+      "thumbnail": "https://i.ytimg.com/vi/-tOpa4F4MjQ/hqdefault.jpg",
+      "date": "2026-12-30",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "One Thing Sadhguru Wants You to Do in 2027",
       "description": "On the first of January, you make a resolution. By the twelfth, you have given it up! Is it really possible to transform who you are?",
@@ -16874,5 +16911,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-30T07:29:21.459299"
+  "last_updated": "2026-12-31T07:33:10.873007"
 }
