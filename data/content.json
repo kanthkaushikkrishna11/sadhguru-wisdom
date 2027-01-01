@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2027-01-01",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2027-01-01",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2026-12-31",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4898,6 +4909,45 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Begin 2027 with Adiyogi Darshan | 24-hour Livestream | 1 Jan 2027, 5:30 AM IST",
+      "description": "Begin 2027 with Adiyogi Darshan. Tune in for 24-hour live darshan on Sadhguru's YouTube channel, beginning at 5:30 AM IST ...",
+      "url": "https://www.youtube.com/watch?v=oEKtRlxetww",
+      "thumbnail": "https://i.ytimg.com/vi/oEKtRlxetww/hqdefault.jpg",
+      "date": "2026-12-31",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "Sadhguru In 2026 - Igniting A Global Movement Towards Raising Human Consciousness",
+      "description": "From engaging with world leaders and fielding candid questions from the youth to offering powerful tools for inner transformation, ...",
+      "url": "https://www.youtube.com/watch?v=fmTsKBU_KBw",
+      "thumbnail": "https://i.ytimg.com/vi/fmTsKBU_KBw/hqdefault.jpg",
+      "date": "2026-12-31",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
+    {
+      "title": "A Young Boy Asks Sadhguru About Lies",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=1mVWXkxXZnY",
+      "thumbnail": "https://i.ytimg.com/vi/1mVWXkxXZnY/hqdefault.jpg",
+      "date": "2027-01-01",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "The Sporting Spirit of Bharat Comes Alive at Adiyogi! | Sadhguru",
       "description": "The sporting spirit of Bharat comes alive at Adiyogi! Catch a glimpse of the grand finale of Isha Gramotsavam 2026.",
@@ -16911,5 +16961,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2026-12-31T07:33:10.873007"
+  "last_updated": "2027-01-01T07:46:07.290578"
 }
