@@ -1,6 +1,17 @@
 {
   "quotes": [
     {
+      "content": "Daily wisdom from Sadhguru - 2027-01-02",
+      "source": "Instagram @sadhguru",
+      "url": "https://www.instagram.com/sadhguru/",
+      "date": "2027-01-02",
+      "tags": [
+        "daily",
+        "wisdom"
+      ],
+      "type": "quote"
+    },
+    {
       "content": "Daily wisdom from Sadhguru - 2027-01-01",
       "source": "Instagram @sadhguru",
       "url": "https://www.instagram.com/sadhguru/",
@@ -4909,6 +4920,19 @@
   ],
   "articles": [],
   "videos": [
+    {
+      "title": "Shiva | Poem by Sadhguru",
+      "description": "Sadhguru 360 A unique, direct-to-audience solo podcast where Sadhguru speaks straight to you, diving deep into topics ranging ...",
+      "url": "https://www.youtube.com/watch?v=-7m_HZQMWuo",
+      "thumbnail": "https://i.ytimg.com/vi/-7m_HZQMWuo/hqdefault.jpg",
+      "date": "2027-01-01",
+      "source": "YouTube Official",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "type": "video"
+    },
     {
       "title": "Begin 2027 with Adiyogi Darshan | 24-hour Livestream | 1 Jan 2027, 5:30 AM IST",
       "description": "Begin 2027 with Adiyogi Darshan. Tune in for 24-hour live darshan on Sadhguru's YouTube channel, beginning at 5:30 AM IST ...",
@@ -16961,5 +16985,5 @@
       "type": "video"
     }
   ],
-  "last_updated": "2027-01-01T07:46:07.290578"
+  "last_updated": "2027-01-02T07:21:46.400447"
 }
